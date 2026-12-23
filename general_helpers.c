@@ -63,6 +63,8 @@ long	ft_push_swap_atoi(const char *str)
 	while (*str >= '0' && *str <= '9')
 	{
 		nb = nb * 10 + (*str - '0');
+		if (nb > (long) INT_MAX + 1)
+			return (nb * sign);
 		str++;
 	}
 	if (*str != '\0')
