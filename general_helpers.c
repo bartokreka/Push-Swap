@@ -22,6 +22,8 @@ int	is_number_convertable(char *str)
 	i = 0;
 	if (str[i] == '-')
 		i++;
+	if (!str[i])
+		return (0);
 	while (str[i])
 	{
 		if (str[i] < 48 || str[i] > 57)
