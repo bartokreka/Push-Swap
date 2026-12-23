@@ -53,12 +53,10 @@ Maintain clean memory management and robust error handling
 Example
 ```
 $ ./push_swap 4 2 3 1
+rra
 pb
-pb
-sa
-pa
-pa
 ra
+pa
 ```
 
 Each line represents a single operation applied to the stacks. The output sequence must sort the input in ascending order.
